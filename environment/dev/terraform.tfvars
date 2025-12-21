@@ -86,7 +86,7 @@ sqldb = {
     max_size_gb  = 2
     sku_name     = "S0"
     enclave_type = "VBS"
-    sql_server   = "erp_sqlserver007"
+    sql_server   = "erpsqlserver007"
     rg_name      = "erp007"
 
     tags = {
