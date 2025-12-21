@@ -161,7 +161,7 @@ vms = {
 
   vm2 = {
     vm_name     = "erpbevm"
-    nic_name    = "be_nic"
+    nic_name    = "erpbe_nic"
     location    = "east us2"
     rg_name     = "erp007"
     vnet_name   = "erp_vnet"
